@@ -3,6 +3,6 @@
       "target": {
         "namespace": "android_app",
         "package_name": "io.github.renworkstudio_ren.mykelasku",
-        "sha256_cert_fingerprints": ["3B:30:5A:3E:52:AD:04:79:AD:E1:8E:8D:C4:A5:35:ED:D5:B1:D2:66:94:2B:F5:2D:B0:F7:42:68:99:4A:01:E1"]
+        "sha256_cert_fingerprints": ["06:BE:92:F2:E4:21:90:EE:0C:40:B3:FD:5A:F4:54:BE:5F:0F:02:F9:59:B1:78:47:F5:FD:62:DC:48:B5:76:1A"]
       }
     }]
