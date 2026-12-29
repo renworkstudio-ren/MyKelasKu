@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.renworkstudio_ren.mykelasku",
+        "sha256_cert_fingerprints": ["3B:30:5A:3E:52:AD:04:79:AD:E1:8E:8D:C4:A5:35:ED:D5:B1:D2:66:94:2B:F5:2D:B0:F7:42:68:99:4A:01:E1"]
+      }
+    }]
